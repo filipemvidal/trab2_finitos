@@ -63,6 +63,7 @@ ff(19)=500; % force applied at node 10 in x-axis
 
 % compute element matrices and vectors, and assemble
 matmtx=fematiso(1,emodule,poisson); % constitutive matrix
+
 for iel=1:nel % loop for the total number of elements
     nd(1)=nodes(iel,1); % 1st connected node for (iel)-th element
     nd(2)=nodes(iel,2); % 2nd connected node for (iel)-th element

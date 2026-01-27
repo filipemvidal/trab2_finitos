@@ -150,6 +150,9 @@ for ielp in range(nel):  # loop for the total number of elements
 # print fem solutions
 num = np.arange(1, sdof + 1)
 displace = np.column_stack((num, disp))
+
+np.set_printoptions(linewidth=200, suppress=False, precision=4)
+
 print("Nodal displacements:")
 print(displace)
 
